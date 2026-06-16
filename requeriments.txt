@@ -1,0 +1,6 @@
+pdf2image 
+pytesseract
+pdfplumber
+PyMuPDF
+pillow
+ttkbootstrap
